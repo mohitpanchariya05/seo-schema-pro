@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seo-schema-pro"
+version = "1.0.0"
+description = "Zero-dependency Schema.org JSON-LD generator and validator for SEO, AEO and GEO"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohit Panchariya" }]
+keywords = ["seo", "schema.org", "json-ld", "structured-data", "geo", "aeo"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+dependencies = []
+
+[project.scripts]
+seo-schema-pro = "seo_schema_pro.cli:main"
+
+[project.urls]
+Homepage = "https://www.vectorinsightglobal.com"
+Author = "https://github.com/mohitpanchariya05"
+
+[tool.setuptools.packages.find]
+include = ["seo_schema_pro*"]
